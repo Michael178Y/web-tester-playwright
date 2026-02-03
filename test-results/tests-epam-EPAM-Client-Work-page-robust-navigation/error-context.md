@@ -1,0 +1,988 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "Skip navigation" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - button [ref=e9] [cursor=pointer]
+          - generic:
+            - navigation "Main navigation":
+              - list:
+                - generic:
+                  - generic:
+                    - generic:
+                      - listitem:
+                        - link "Services" [ref=e11] [cursor=pointer]:
+                          - /url: /services
+                        - button "Services" [ref=e12] [cursor=pointer]
+                      - listitem:
+                        - generic [ref=e14]: Industries
+                        - button "Industries" [ref=e15] [cursor=pointer]
+                      - listitem:
+                        - link "Insights" [ref=e17] [cursor=pointer]:
+                          - /url: /insights
+                        - button "Insights" [ref=e18] [cursor=pointer]
+                      - listitem:
+                        - link "About" [ref=e20] [cursor=pointer]:
+                          - /url: /about
+                        - button "About" [ref=e21] [cursor=pointer]
+                      - listitem:
+                        - link "Careers" [ref=e23] [cursor=pointer]:
+                          - /url: /careers
+                        - button "Careers" [ref=e24] [cursor=pointer]
+        - link "EPAM EPAM" [ref=e27] [cursor=pointer]:
+          - /url: https://www.epam.com
+          - img "EPAM" [ref=e28]
+          - img "EPAM" [ref=e29]
+        - navigation "Main navigation" [ref=e33]:
+          - list [ref=e34]:
+            - listitem [ref=e35]:
+              - link "Services" [ref=e37] [cursor=pointer]:
+                - /url: /services
+              - 'button "Expand: Services" [ref=e38] [cursor=pointer]'
+            - listitem [ref=e39]:
+              - generic [ref=e41]: Industries
+              - 'button "Expand: Industries" [ref=e42] [cursor=pointer]'
+            - listitem [ref=e43]:
+              - link "Insights" [ref=e45] [cursor=pointer]:
+                - /url: /insights
+              - 'button "Expand: Insights" [ref=e46] [cursor=pointer]'
+            - listitem [ref=e47]:
+              - link "About" [ref=e49] [cursor=pointer]:
+                - /url: /about
+              - 'button "Expand: About" [ref=e50] [cursor=pointer]'
+            - listitem [ref=e51]:
+              - link "Careers" [ref=e53] [cursor=pointer]:
+                - /url: /careers
+              - 'button "Expand: Careers" [ref=e54] [cursor=pointer]'
+        - link "CONTACT US" [ref=e56] [cursor=pointer]:
+          - /url: https://www.epam.com/about/who-we-are/contact
+        - list [ref=e57]:
+          - listitem
+          - listitem [ref=e58]:
+            - button "Global (EN)" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]:
+                - text: Global
+                - generic [ref=e63]: (EN)
+              - generic [ref=e64]:
+                - img [ref=e66]
+                - img [ref=e69]
+          - listitem [ref=e71]:
+            - button "Search" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Search
+    - main [ref=e76]:
+      - generic [ref=e77]:
+        - generic [ref=e79]:
+          - generic [ref=e82]:
+            - generic [ref=e85]:
+              - img [ref=e86]
+              - generic [ref=e87]:
+                - paragraph [ref=e91]:
+                  - generic [ref=e92]:
+                    - text: Rethinking
+                    - generic [ref=e93]: Network
+                    - generic [ref=e94]: Security
+                    - text: ": Embrace Inevitability of Breaches to Strengthen Defenses"
+                - link [ref=e96] [cursor=pointer]:
+                  - /url: https://www.epam.com/insights/blogs/rethinking-network-security-embrace-inevitability-of-breaches-to-strengthen-defenses
+                  - text: Read More
+                  - img [ref=e97]
+            - generic [ref=e101]:
+              - img [ref=e102]
+              - generic [ref=e103]:
+                - paragraph [ref=e107]:
+                  - generic [ref=e108]:
+                    - text: EPAM and Baker Hughes Collaborate to Transform the Energy Sector
+                    - generic [ref=e109]: Leveraging Advanced AI Implementations
+                - link [ref=e111] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-and-baker-hughes-collaborate-to-transform-the-energy-sector-leveraging-advanced-ai-implementations
+                  - text: Read More
+                  - img [ref=e112]
+            - generic [ref=e116]:
+              - img [ref=e117]
+              - generic [ref=e118]:
+                - paragraph [ref=e122]:
+                  - generic [ref=e123]:
+                    - text: EPAM Expands Collaboration with Google Cloud to Deliver
+                    - generic [ref=e124]: Scalable AI Solutions
+                    - text: for Industry Transformation
+                - link [ref=e126] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-expands-collaboration-with-google-cloud-to-deliver-scalable-ai-solutions-for-industry-transformation
+                  - text: Read More
+                  - img [ref=e127]
+            - generic [ref=e134]:
+              - heading [level=1] [ref=e138]:
+                - generic [ref=e139]:
+                  - generic [ref=e140]: Engineering the
+                  - generic [ref=e141]: Future
+                - superscript [ref=e144]: ™
+              - link [ref=e148] [cursor=pointer]:
+                - /url: https://www.epam.com/services/client-work
+                - text: Explore Our Client Work
+                - img [ref=e149]
+            - generic [ref=e153]:
+              - img [ref=e154]
+              - generic [ref=e155]:
+                - paragraph [ref=e159]:
+                  - generic [ref=e160]:
+                    - generic [ref=e161]: AI/Run
+                    - generic [ref=e162]: .Transform
+                    - text: "™: Accelerating AI-Native Enterprise-Wide Transformation"
+                - link [ref=e164] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/artificial-intelligence
+                  - text: Read More
+                  - img [ref=e165]
+            - generic [ref=e169]:
+              - img [ref=e170]
+              - generic [ref=e171]:
+                - paragraph [ref=e175]:
+                  - generic [ref=e176]:
+                    - text: "EPAM Releases DIAL 3.0: An Evolution of Open-Source"
+                    - generic [ref=e177]: GenAI Enterprise
+                    - text: Platform
+                - link [ref=e179] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-releases-dial-3-0-an-evolution-of-open-source-genai-enterprise-platform
+                  - text: Read More
+                  - img [ref=e180]
+            - generic [ref=e187]:
+              - paragraph [ref=e191]:
+                - generic [ref=e192]:
+                  - text: "From Hype to Impact: How Enterprises Can Unlock Real"
+                  - generic [ref=e193]: Business Value
+                  - text: with AI
+              - link "Read the Report" [ref=e195] [cursor=pointer]:
+                - /url: https://www.epam.com/ai-report-2025
+                - text: Read the Report
+                - img [ref=e196]
+            - generic [ref=e200]:
+              - img [ref=e201]
+              - generic [ref=e202]:
+                - paragraph [ref=e206]:
+                  - generic [ref=e207]:
+                    - text: Rethinking
+                    - generic [ref=e208]: Network
+                    - generic [ref=e209]: Security
+                    - text: ": Embrace Inevitability of Breaches to Strengthen Defenses"
+                - link [ref=e211] [cursor=pointer]:
+                  - /url: https://www.epam.com/insights/blogs/rethinking-network-security-embrace-inevitability-of-breaches-to-strengthen-defenses
+                  - text: Read More
+                  - img [ref=e212]
+            - generic [ref=e216]:
+              - img [ref=e217]
+              - generic [ref=e218]:
+                - paragraph [ref=e222]:
+                  - generic [ref=e223]:
+                    - text: EPAM and Baker Hughes Collaborate to Transform the Energy Sector
+                    - generic [ref=e224]: Leveraging Advanced AI Implementations
+                - link [ref=e226] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-and-baker-hughes-collaborate-to-transform-the-energy-sector-leveraging-advanced-ai-implementations
+                  - text: Read More
+                  - img [ref=e227]
+            - generic [ref=e231]:
+              - img [ref=e232]
+              - generic [ref=e233]:
+                - paragraph [ref=e237]:
+                  - generic [ref=e238]:
+                    - text: EPAM Expands Collaboration with Google Cloud to Deliver
+                    - generic [ref=e239]: Scalable AI Solutions
+                    - text: for Industry Transformation
+                - link [ref=e241] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-expands-collaboration-with-google-cloud-to-deliver-scalable-ai-solutions-for-industry-transformation
+                  - text: Read More
+                  - img [ref=e242]
+            - generic [ref=e249]:
+              - heading [level=1] [ref=e253]:
+                - generic [ref=e254]:
+                  - generic [ref=e255]: Engineering the
+                  - generic [ref=e256]: Future
+                - superscript [ref=e259]: ™
+              - link [ref=e263] [cursor=pointer]:
+                - /url: https://www.epam.com/services/client-work
+                - text: Explore Our Client Work
+                - img [ref=e264]
+            - generic [ref=e268]:
+              - img [ref=e269]
+              - generic [ref=e270]:
+                - paragraph [ref=e274]:
+                  - generic [ref=e275]:
+                    - generic [ref=e276]: AI/Run
+                    - generic [ref=e277]: .Transform
+                    - text: "™: Accelerating AI-Native Enterprise-Wide Transformation"
+                - link [ref=e279] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/artificial-intelligence
+                  - text: Read More
+                  - img [ref=e280]
+            - generic [ref=e284]:
+              - img [ref=e285]
+              - generic [ref=e286]:
+                - paragraph [ref=e290]:
+                  - generic [ref=e291]:
+                    - text: "EPAM Releases DIAL 3.0: An Evolution of Open-Source"
+                    - generic [ref=e292]: GenAI Enterprise
+                    - text: Platform
+                - link [ref=e294] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-releases-dial-3-0-an-evolution-of-open-source-genai-enterprise-platform
+                  - text: Read More
+                  - img [ref=e295]
+            - generic [ref=e302]:
+              - paragraph [ref=e306]:
+                - generic [ref=e307]:
+                  - text: "From Hype to Impact: How Enterprises Can Unlock Real"
+                  - generic [ref=e308]: Business Value
+                  - text: with AI
+              - link [ref=e310] [cursor=pointer]:
+                - /url: https://www.epam.com/ai-report-2025
+                - text: Read the Report
+                - img [ref=e311]
+            - generic [ref=e315]:
+              - img [ref=e316]
+              - generic [ref=e317]:
+                - paragraph [ref=e321]:
+                  - generic [ref=e322]:
+                    - text: Rethinking
+                    - generic [ref=e323]: Network
+                    - generic [ref=e324]: Security
+                    - text: ": Embrace Inevitability of Breaches to Strengthen Defenses"
+                - link [ref=e326] [cursor=pointer]:
+                  - /url: https://www.epam.com/insights/blogs/rethinking-network-security-embrace-inevitability-of-breaches-to-strengthen-defenses
+                  - text: Read More
+                  - img [ref=e327]
+          - generic [ref=e329]:
+            - button [ref=e330] [cursor=pointer]:
+              - img [ref=e331]
+            - generic [ref=e333]: 03 / 07
+            - button [ref=e334] [cursor=pointer]:
+              - img [ref=e335]
+        - paragraph [ref=e351]:
+          - generic [ref=e352]: We can help you
+          - generic [ref=e354]: reimagine
+          - generic [ref=e356]: your business through a digital lens.
+        - generic [ref=e362]:
+          - paragraph [ref=e367]:
+            - generic [ref=e369]:
+              - text: Customer
+              - text: Results
+          - paragraph [ref=e379]: Our teams of technologists, strategists and designers deliver powerful digital experiences. We specialize in 11 industries across 55+ countries & regions, delivering innovative solutions to our customers’ most challenging problems. The numbers speak for themselves.
+          - paragraph [ref=e384]:
+            - link "Learn More" [ref=e385] [cursor=pointer]:
+              - /url: /services/client-work
+              - text: Learn More
+              - img [ref=e386]
+        - generic [ref=e392]:
+          - generic [ref=e393]:
+            - heading "16x" [level=3] [ref=e394]
+            - paragraph [ref=e396]:
+              - text: Greater Website Deployment
+              - text: Capacity for Bacardi
+          - generic [ref=e397]:
+            - heading "350M" [level=3] [ref=e398]
+            - paragraph [ref=e400]: Players for Epic Games
+          - generic [ref=e401]:
+            - heading "30%" [level=3] [ref=e402]
+            - paragraph [ref=e404]:
+              - text: Increase in Online Quotes
+              - text: for LV= General Insurance
+          - generic [ref=e405]:
+            - heading "20K" [level=3] [ref=e406]
+            - paragraph [ref=e408]:
+              - text: Unique Visitors/Hour Supported
+              - text: for Tele2 Netherlands
+          - generic [ref=e409]:
+            - heading "400K" [level=3] [ref=e410]
+            - paragraph [ref=e412]:
+              - text: Active Users/Month for
+              - text: Liberty Global
+          - generic [ref=e413]:
+            - heading "75K" [level=3] [ref=e414]
+            - paragraph [ref=e416]: Bookings/Day for Vue
+        - generic [ref=e420]:
+          - generic [ref=e423]:
+            - generic [ref=e426]:
+              - img [ref=e427]
+              - generic [ref=e428]:
+                - generic [ref=e429]:
+                  - paragraph [ref=e432]:
+                    - generic [ref=e434]: CASE STUDY
+                  - paragraph [ref=e439]:
+                    - generic [ref=e440]:
+                      - generic [ref=e441]: Leveraging GenAI
+                      - text: to Increase Productivity
+                - link [ref=e443] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/leveraging-genai-to-increase-productivity
+                  - text: Read More
+                  - img [ref=e444]
+            - generic [ref=e448]:
+              - img [ref=e449]
+              - generic [ref=e450]:
+                - generic [ref=e451]:
+                  - paragraph [ref=e454]:
+                    - generic [ref=e456]: CASE STUDY
+                  - paragraph [ref=e461]:
+                    - generic [ref=e462]:
+                      - text: "Happiness in Every Click: Boden’s"
+                      - generic [ref=e463]: Digital Evolution
+                - link [ref=e465] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/happiness-in-every-click-boden-s-digital-evolution
+                  - text: Read More
+                  - img [ref=e466]
+            - generic [ref=e470]:
+              - img [ref=e471]
+              - generic [ref=e472]:
+                - generic [ref=e473]:
+                  - paragraph [ref=e476]:
+                    - generic [ref=e478]: CASE STUDY
+                  - paragraph [ref=e483]:
+                    - generic [ref=e484]:
+                      - text: Enabling
+                      - generic [ref=e485]: Creativity
+                      - text: for Game Developers via the Cloud
+                - link [ref=e487] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/enabling-creativity-for-game-developers-via-the-cloud
+                  - text: Read More
+                  - img [ref=e488]
+            - generic [ref=e492]:
+              - img [ref=e493]
+              - generic [ref=e494]:
+                - generic [ref=e495]:
+                  - paragraph [ref=e498]:
+                    - generic [ref=e500]: CASE STUDY
+                  - paragraph [ref=e505]:
+                    - generic [ref=e506]:
+                      - text: Powering the Software Development Lifecycle with
+                      - generic [ref=e507]: Generative AI
+                - link "Read More" [ref=e509] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/powering-the-software-development-lifecycle-with-generative-ai
+                  - text: Read More
+                  - img [ref=e510]
+            - generic [ref=e514]:
+              - img [ref=e515]
+              - generic [ref=e516]:
+                - generic [ref=e517]:
+                  - paragraph [ref=e520]:
+                    - generic [ref=e522]: CASE STUDY
+                  - paragraph [ref=e527]:
+                    - generic [ref=e528]:
+                      - text: Smarter Store Operations
+                      - generic [ref=e529]: Powered by AI
+                - link [ref=e531] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/smarter-store-operations-powered-by-ai
+                  - text: Read More
+                  - img [ref=e532]
+            - generic [ref=e536]:
+              - img [ref=e537]
+              - generic [ref=e538]:
+                - generic [ref=e539]:
+                  - paragraph [ref=e542]:
+                    - generic [ref=e544]: CASE STUDY
+                  - paragraph [ref=e549]:
+                    - generic [ref=e550]:
+                      - generic [ref=e551]: Leveraging GenAI
+                      - text: to Increase Productivity
+                - link [ref=e553] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/leveraging-genai-to-increase-productivity
+                  - text: Read More
+                  - img [ref=e554]
+            - generic [ref=e558]:
+              - img [ref=e559]
+              - generic [ref=e560]:
+                - generic [ref=e561]:
+                  - paragraph [ref=e564]:
+                    - generic [ref=e566]: CASE STUDY
+                  - paragraph [ref=e571]:
+                    - generic [ref=e572]:
+                      - text: "Happiness in Every Click: Boden’s"
+                      - generic [ref=e573]: Digital Evolution
+                - link [ref=e575] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/happiness-in-every-click-boden-s-digital-evolution
+                  - text: Read More
+                  - img [ref=e576]
+            - generic [ref=e580]:
+              - img [ref=e581]
+              - generic [ref=e582]:
+                - generic [ref=e583]:
+                  - paragraph [ref=e586]:
+                    - generic [ref=e588]: CASE STUDY
+                  - paragraph [ref=e593]:
+                    - generic [ref=e594]:
+                      - text: Enabling
+                      - generic [ref=e595]: Creativity
+                      - text: for Game Developers via the Cloud
+                - link [ref=e597] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/enabling-creativity-for-game-developers-via-the-cloud
+                  - text: Read More
+                  - img [ref=e598]
+            - generic [ref=e602]:
+              - img [ref=e603]
+              - generic [ref=e604]:
+                - generic [ref=e605]:
+                  - paragraph [ref=e608]:
+                    - generic [ref=e610]: CASE STUDY
+                  - paragraph [ref=e615]:
+                    - generic [ref=e616]:
+                      - text: Powering the Software Development Lifecycle with
+                      - generic [ref=e617]: Generative AI
+                - link [ref=e619] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/powering-the-software-development-lifecycle-with-generative-ai
+                  - text: Read More
+                  - img [ref=e620]
+            - generic [ref=e624]:
+              - img [ref=e625]
+              - generic [ref=e626]:
+                - generic [ref=e627]:
+                  - paragraph [ref=e630]:
+                    - generic [ref=e632]: CASE STUDY
+                  - paragraph [ref=e637]:
+                    - generic [ref=e638]:
+                      - text: Smarter Store Operations
+                      - generic [ref=e639]: Powered by AI
+                - link [ref=e641] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/smarter-store-operations-powered-by-ai
+                  - text: Read More
+                  - img [ref=e642]
+            - generic [ref=e646]:
+              - img [ref=e647]
+              - generic [ref=e648]:
+                - generic [ref=e649]:
+                  - paragraph [ref=e652]:
+                    - generic [ref=e654]: CASE STUDY
+                  - paragraph [ref=e659]:
+                    - generic [ref=e660]:
+                      - generic [ref=e661]: Leveraging GenAI
+                      - text: to Increase Productivity
+                - link [ref=e663] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/client-work/leveraging-genai-to-increase-productivity
+                  - text: Read More
+                  - img [ref=e664]
+          - generic [ref=e666]:
+            - button [ref=e667] [cursor=pointer]:
+              - img [ref=e668]
+            - generic [ref=e670]: 01 / 05
+            - button [ref=e671] [cursor=pointer]:
+              - img [ref=e672]
+        - generic [ref=e675]:
+          - generic [ref=e678]:
+            - generic [ref=e681]:
+              - generic [ref=e682]:
+                - generic [ref=e683]:
+                  - paragraph [ref=e687]:
+                    - generic [ref=e689]: PRESS RELEASE
+                  - paragraph [ref=e698]:
+                    - generic [ref=e700]: EPAM Receives 2025 AWS Global Innovation Partner of the Year
+                - link [ref=e702] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-receives-2025-aws-global-innovation-partner-of-the-year
+                  - text: Learn More
+                  - img [ref=e703]
+              - img [ref=e707]
+            - generic [ref=e710]:
+              - generic [ref=e711]:
+                - generic [ref=e712]:
+                  - paragraph [ref=e716]:
+                    - generic [ref=e718]: NEWS
+                  - paragraph [ref=e722]:
+                    - generic [ref=e724]: EPAM Recognized as a Top IT Sourcing Vendor in Germany for Third Consecutive Year
+                - link [ref=e726] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-reinforces-leadership-in-german-it-market-with-top-rankings-in-2025-whitelane-research-study
+                  - text: Learn More
+                  - img [ref=e727]
+              - img [ref=e731]
+            - generic [ref=e734]:
+              - generic [ref=e735]:
+                - generic [ref=e736]:
+                  - paragraph [ref=e740]:
+                    - generic [ref=e742]: NEWS
+                  - paragraph [ref=e751]:
+                    - generic [ref=e753]: EPAM Wins the 2025 Microsoft Partner of the Year Award
+                - link [ref=e755] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-wins-the-2025-microsoft-innovate-with-azure-ai-platform-partner-of-the-year-award
+                  - text: Learn More
+                  - img [ref=e756]
+              - img [ref=e760]
+            - generic [ref=e763]:
+              - generic [ref=e764]:
+                - generic [ref=e765]:
+                  - paragraph [ref=e769]:
+                    - generic [ref=e771]: NEWS
+                  - paragraph [ref=e780]:
+                    - generic [ref=e782]: EPAM’s Agentic QA™ Brings Human-AI Synergy to Software Testing
+                - link [ref=e784] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/revolutionizing-qa-epams-agentic-qa-brings-human-ai-synergy-to-software-testing
+                  - text: Learn More
+                  - img [ref=e785]
+              - img [ref=e789]
+            - generic [ref=e792]:
+              - generic [ref=e793]:
+                - generic [ref=e794]:
+                  - paragraph [ref=e798]:
+                    - generic [ref=e800]: NEWS
+                  - paragraph [ref=e804]:
+                    - generic [ref=e806]: EPAM Recognized as Leading Application Services IT Vendor for Third Consecutive Year
+                - link "Learn More" [ref=e808] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-recognized-as-leading-application-services-it-vendor-for-third-consecutive-year
+                  - text: Learn More
+                  - img [ref=e809]
+              - img [ref=e813]
+            - generic [ref=e816]:
+              - generic [ref=e817]:
+                - generic [ref=e818]:
+                  - paragraph [ref=e822]:
+                    - generic [ref=e824]: NEWS
+                  - paragraph [ref=e833]:
+                    - generic [ref=e835]: EPAM to Host Investor Day on March 12, 2026
+                - link [ref=e837] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-to-host-investor-day-on-march-12-2026
+                  - text: Learn More
+                  - img [ref=e838]
+              - img [ref=e842]
+            - generic [ref=e845]:
+              - generic [ref=e846]:
+                - generic [ref=e847]:
+                  - paragraph [ref=e851]:
+                    - generic [ref=e853]: NEWS
+                  - paragraph [ref=e862]:
+                    - generic [ref=e864]: EPAM and Cursor Announce Strategic Partnership to Build and Scale AI-Native Teams for Global Enterprises
+                - link [ref=e866] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-and-cursor-announce-strategic-partnership-to-build-and-scale-ai-native-teams-for-global-enterprises
+                  - text: Learn More
+                  - img [ref=e867]
+              - img [ref=e871]
+            - generic [ref=e874]:
+              - generic [ref=e875]:
+                - generic [ref=e876]:
+                  - paragraph [ref=e880]:
+                    - generic [ref=e882]: PRESS RELEASE
+                  - paragraph [ref=e891]:
+                    - generic [ref=e893]: EPAM Launches Seven Advanced AI Agents on Google Cloud Marketplace, Delivering High-Impact Solutions for Complex Industry Challenges
+                - link [ref=e895] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-launches-seven-advanced-ai-agents-on-google-cloud-marketplace-delivering-high-impact-solutions-for-complex-industry-challenges
+                  - text: Learn More
+                  - img [ref=e896]
+              - img [ref=e900]
+            - generic [ref=e903]:
+              - generic [ref=e904]:
+                - generic [ref=e905]:
+                  - paragraph [ref=e909]:
+                    - generic [ref=e911]: PRESS RELEASE
+                  - paragraph [ref=e920]:
+                    - generic [ref=e922]: EPAM Receives 2025 AWS Global Innovation Partner of the Year
+                - link [ref=e924] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-receives-2025-aws-global-innovation-partner-of-the-year
+                  - text: Learn More
+                  - img [ref=e925]
+              - img [ref=e929]
+            - generic [ref=e932]:
+              - generic [ref=e933]:
+                - generic [ref=e934]:
+                  - paragraph [ref=e938]:
+                    - generic [ref=e940]: NEWS
+                  - paragraph [ref=e944]:
+                    - generic [ref=e946]: EPAM Recognized as a Top IT Sourcing Vendor in Germany for Third Consecutive Year
+                - link [ref=e948] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-reinforces-leadership-in-german-it-market-with-top-rankings-in-2025-whitelane-research-study
+                  - text: Learn More
+                  - img [ref=e949]
+              - img [ref=e953]
+            - generic [ref=e956]:
+              - generic [ref=e957]:
+                - generic [ref=e958]:
+                  - paragraph [ref=e962]:
+                    - generic [ref=e964]: NEWS
+                  - paragraph [ref=e973]:
+                    - generic [ref=e975]: EPAM Wins the 2025 Microsoft Partner of the Year Award
+                - link [ref=e977] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-wins-the-2025-microsoft-innovate-with-azure-ai-platform-partner-of-the-year-award
+                  - text: Learn More
+                  - img [ref=e978]
+              - img [ref=e982]
+            - generic [ref=e985]:
+              - generic [ref=e986]:
+                - generic [ref=e987]:
+                  - paragraph [ref=e991]:
+                    - generic [ref=e993]: NEWS
+                  - paragraph [ref=e1002]:
+                    - generic [ref=e1004]: EPAM’s Agentic QA™ Brings Human-AI Synergy to Software Testing
+                - link [ref=e1006] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/revolutionizing-qa-epams-agentic-qa-brings-human-ai-synergy-to-software-testing
+                  - text: Learn More
+                  - img [ref=e1007]
+              - img [ref=e1011]
+            - generic [ref=e1014]:
+              - generic [ref=e1015]:
+                - generic [ref=e1016]:
+                  - paragraph [ref=e1020]:
+                    - generic [ref=e1022]: NEWS
+                  - paragraph [ref=e1026]:
+                    - generic [ref=e1028]: EPAM Recognized as Leading Application Services IT Vendor for Third Consecutive Year
+                - link [ref=e1030] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-recognized-as-leading-application-services-it-vendor-for-third-consecutive-year
+                  - text: Learn More
+                  - img [ref=e1031]
+              - img [ref=e1035]
+            - generic [ref=e1038]:
+              - generic [ref=e1039]:
+                - generic [ref=e1040]:
+                  - paragraph [ref=e1044]:
+                    - generic [ref=e1046]: NEWS
+                  - paragraph [ref=e1055]:
+                    - generic [ref=e1057]: EPAM to Host Investor Day on March 12, 2026
+                - link [ref=e1059] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-to-host-investor-day-on-march-12-2026
+                  - text: Learn More
+                  - img [ref=e1060]
+              - img [ref=e1064]
+            - generic [ref=e1067]:
+              - generic [ref=e1068]:
+                - generic [ref=e1069]:
+                  - paragraph [ref=e1073]:
+                    - generic [ref=e1075]: NEWS
+                  - paragraph [ref=e1084]:
+                    - generic [ref=e1086]: EPAM and Cursor Announce Strategic Partnership to Build and Scale AI-Native Teams for Global Enterprises
+                - link [ref=e1088] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2026/epam-and-cursor-announce-strategic-partnership-to-build-and-scale-ai-native-teams-for-global-enterprises
+                  - text: Learn More
+                  - img [ref=e1089]
+              - img [ref=e1093]
+            - generic [ref=e1096]:
+              - generic [ref=e1097]:
+                - generic [ref=e1098]:
+                  - paragraph [ref=e1102]:
+                    - generic [ref=e1104]: PRESS RELEASE
+                  - paragraph [ref=e1113]:
+                    - generic [ref=e1115]: EPAM Launches Seven Advanced AI Agents on Google Cloud Marketplace, Delivering High-Impact Solutions for Complex Industry Challenges
+                - link [ref=e1117] [cursor=pointer]:
+                  - /url: https://www.epam.com/about/newsroom/press-releases/2025/epam-launches-seven-advanced-ai-agents-on-google-cloud-marketplace-delivering-high-impact-solutions-for-complex-industry-challenges
+                  - text: Learn More
+                  - img [ref=e1118]
+              - img [ref=e1122]
+          - generic [ref=e1123]:
+            - button [ref=e1124] [cursor=pointer]:
+              - img [ref=e1125]
+            - generic [ref=e1127]: 01 / 08
+            - button [ref=e1128] [cursor=pointer]:
+              - img [ref=e1129]
+        - generic [ref=e1146]:
+          - paragraph [ref=e1149]:
+            - generic [ref=e1150]: We’ve partnered with over 150 leading technology companies
+          - paragraph [ref=e1155]:
+            - link "Learn More About Our Partners" [ref=e1156] [cursor=pointer]:
+              - /url: /services/partners
+              - text: Learn More About Our Partners
+              - img [ref=e1157]
+        - list [ref=e1166]:
+          - listitem [ref=e1167]:
+            - generic [ref=e1168]:
+              - separator [ref=e1170]
+              - list [ref=e1173]:
+                - listitem [ref=e1174]:
+                  - generic [ref=e1175]: Acquia
+              - separator [ref=e1177]
+              - list [ref=e1180]:
+                - listitem [ref=e1181]:
+                  - generic [ref=e1182]: BigCommerce
+              - separator [ref=e1184]
+              - list [ref=e1187]:
+                - listitem [ref=e1188]:
+                  - generic [ref=e1189]: Contentstack
+              - separator [ref=e1191]
+              - list [ref=e1194]:
+                - listitem [ref=e1195]:
+                  - generic [ref=e1196]: Microsoft
+              - separator [ref=e1198]
+              - list [ref=e1201]:
+                - listitem [ref=e1202]:
+                  - generic [ref=e1203]: SAP
+          - listitem [ref=e1204]:
+            - generic [ref=e1205]:
+              - separator [ref=e1207]
+              - list [ref=e1210]:
+                - listitem [ref=e1211]:
+                  - generic [ref=e1212]: Adobe
+              - separator [ref=e1214]
+              - list [ref=e1217]:
+                - listitem [ref=e1218]:
+                  - generic [ref=e1219]: commercetools
+              - separator [ref=e1221]
+              - list [ref=e1224]:
+                - listitem [ref=e1225]:
+                  - generic [ref=e1226]: Fluent Commerce
+              - separator [ref=e1228]
+              - list [ref=e1231]:
+                - listitem [ref=e1232]:
+                  - generic [ref=e1233]: Oracle
+              - separator [ref=e1235]
+              - list [ref=e1238]:
+                - listitem [ref=e1239]:
+                  - generic [ref=e1240]: Sitecore
+          - listitem [ref=e1241]:
+            - generic [ref=e1242]:
+              - separator [ref=e1244]
+              - list [ref=e1247]:
+                - listitem [ref=e1248]:
+                  - generic [ref=e1249]: AWS
+              - separator [ref=e1251]
+              - list [ref=e1254]:
+                - listitem [ref=e1255]: Contentful
+              - separator [ref=e1257]
+              - list [ref=e1260]:
+                - listitem [ref=e1261]:
+                  - generic [ref=e1262]: Google Cloud
+              - separator [ref=e1264]
+              - list [ref=e1267]:
+                - listitem [ref=e1268]:
+                  - generic [ref=e1269]: Salesforce
+        - generic [ref=e1285]:
+          - heading "FEATURED STORIES" [level=3] [ref=e1286]
+          - link "Enterprise GenAI Upskilling for Digital Experts Case Study Business Services & Publishing, Talent Enablement, Artificial Intelligence, Generative AI Enterprise GenAI Upskilling for Digital Experts Read more" [ref=e1287]:
+            - /url: https://www.epam.com/services/client-work/enterprise-genai-upskilling-for-digital-experts
+            - img "Enterprise GenAI Upskilling for Digital Experts" [ref=e1289]
+            - generic [ref=e1290]:
+              - paragraph [ref=e1291]: Case Study
+              - paragraph [ref=e1292]: Business Services & Publishing, Talent Enablement, Artificial Intelligence, Generative AI
+              - paragraph [ref=e1293]: Enterprise GenAI Upskilling for Digital Experts
+              - generic [ref=e1294]:
+                - paragraph [ref=e1295]: Read more
+                - img [ref=e1297]
+        - list [ref=e1307]:
+          - listitem [ref=e1308]:
+            - link "Report EPAM CONTINUUM Cybersecurity, Strategy, Cloud, Engineering From Taming Complexity to Achieving Cloud Mastery" [ref=e1309]:
+              - /url: https://www.epam.com/insights/research/from-taming-cloud-complexity-to-achieving-cloud-mastery
+              - paragraph [ref=e1310]: Report
+              - paragraph [ref=e1313]: EPAM CONTINUUM
+              - paragraph [ref=e1314]: Cybersecurity, Strategy, Cloud, Engineering
+              - paragraph [ref=e1315]: From Taming Complexity to Achieving Cloud Mastery
+              - img [ref=e1317]
+          - listitem [ref=e1319]:
+            - link "Report Three Ways Leaders Impede Their Company’s Digital Transformation" [ref=e1320]:
+              - /url: https://www.epam.com/research-results-from-the-survey-of-leaders-in-it-and-people-departments
+              - paragraph [ref=e1321]: Report
+              - paragraph
+              - paragraph [ref=e1323]: Three Ways Leaders Impede Their Company’s Digital Transformation
+              - img [ref=e1325]
+          - listitem [ref=e1327]:
+            - link "Blog Beyond Composable Technology" [ref=e1328]:
+              - /url: https://www.epam.com/insights/blogs/beyond-composable-technology-maximizing-value-with-a-composable-operating-model
+              - paragraph [ref=e1329]: Blog
+              - paragraph
+              - paragraph [ref=e1330]: Beyond Composable Technology
+              - img [ref=e1332]
+          - listitem [ref=e1334]:
+            - link "White Paper Zero Trust Implementation, Cybersecurity A Guide to Zero Trust Cybersecurity" [ref=e1335]:
+              - /url: https://www.epam.com/insights/white-papers/a-guide-to-zero-trust-cybersecurity-for-modern-enterprises
+              - paragraph [ref=e1336]: White Paper
+              - paragraph [ref=e1337]: Zero Trust Implementation, Cybersecurity
+              - paragraph [ref=e1338]: A Guide to Zero Trust Cybersecurity
+              - img [ref=e1340]
+        - generic [ref=e1348]:
+          - generic [ref=e1350]:
+            - paragraph [ref=e1354]:
+              - generic [ref=e1356]: OUR COMMITMENT
+            - generic [ref=e1357]:
+              - paragraph [ref=e1360]:
+                - generic [ref=e1361]: Supporting Ukraine with Humanitarian Aid
+              - paragraph [ref=e1366]:
+                - link "Learn More" [ref=e1367] [cursor=pointer]:
+                  - /url: /support-ukraine
+                  - text: Learn More
+                  - img [ref=e1368]
+          - img [ref=e1372]
+        - generic [ref=e1377]:
+          - paragraph [ref=e1382]:
+            - generic [ref=e1384]:
+              - text: Our
+              - text: Locations
+          - generic [ref=e1386]:
+            - tablist [ref=e1389]:
+              - tab "AMERICAS" [selected] [ref=e1390] [cursor=pointer]
+              - tab "EMEA" [ref=e1391] [cursor=pointer]
+              - tab "APAC" [ref=e1392] [cursor=pointer]
+            - tabpanel [ref=e1393]:
+              - generic [ref=e1398]:
+                - generic [ref=e1400]:
+                  - img [ref=e1402]
+                  - button [ref=e1403] [cursor=pointer]:
+                    - generic [ref=e1404]: Colombia
+                - generic [ref=e1406]:
+                  - img [ref=e1408]
+                  - button [ref=e1409] [cursor=pointer]:
+                    - generic [ref=e1410]: Dominican Republic
+                - generic [ref=e1412]:
+                  - img [ref=e1414]
+                  - button [ref=e1415] [cursor=pointer]:
+                    - generic [ref=e1416]: Mexico
+                - generic [ref=e1418]:
+                  - img [ref=e1420]
+                  - button [ref=e1421] [cursor=pointer]:
+                    - generic [ref=e1422]: United States
+                - generic [ref=e1424]:
+                  - img "Argentina" [ref=e1426]
+                  - button "Card 1 of 6 Argentina" [ref=e1427] [cursor=pointer]:
+                    - generic [ref=e1428]: Argentina
+                - generic [ref=e1430]:
+                  - img [ref=e1432]
+                  - button [ref=e1433] [cursor=pointer]:
+                    - generic [ref=e1434]: Canada
+                - generic [ref=e1436]:
+                  - img [ref=e1438]
+                  - button [ref=e1439] [cursor=pointer]:
+                    - generic [ref=e1440]: Colombia
+                - generic [ref=e1442]:
+                  - img [ref=e1444]
+                  - button [ref=e1445] [cursor=pointer]:
+                    - generic [ref=e1446]: Dominican Republic
+                - generic [ref=e1448]:
+                  - img [ref=e1450]
+                  - button [ref=e1451] [cursor=pointer]:
+                    - generic [ref=e1452]: Mexico
+                - generic [ref=e1454]:
+                  - img [ref=e1456]
+                  - button [ref=e1457] [cursor=pointer]:
+                    - generic [ref=e1458]: United States
+                - generic [ref=e1460]:
+                  - img [ref=e1462]
+                  - button [ref=e1463] [cursor=pointer]:
+                    - generic [ref=e1464]: Argentina
+                - generic [ref=e1466]:
+                  - img [ref=e1468]
+                  - button [ref=e1469] [cursor=pointer]:
+                    - generic [ref=e1470]: Canada
+                - generic [ref=e1472]:
+                  - img [ref=e1474]
+                  - button [ref=e1475] [cursor=pointer]:
+                    - generic [ref=e1476]: Colombia
+                - generic [ref=e1478]:
+                  - img [ref=e1480]
+                  - button [ref=e1481] [cursor=pointer]:
+                    - generic [ref=e1482]: Dominican Republic
+        - generic [ref=e1508]:
+          - paragraph [ref=e1515]:
+            - generic [ref=e1519]: APPLY
+          - paragraph [ref=e1524]:
+            - generic [ref=e1526]: Join Our Team Today
+          - paragraph [ref=e1529]: Work with the best minds in the business.
+          - paragraph [ref=e1534]:
+            - link "Learn More" [ref=e1535] [cursor=pointer]:
+              - /url: https://careers.epam.com/en/jobs/?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search
+              - text: Learn More
+              - img [ref=e1536]
+    - contentinfo [ref=e1542]:
+      - generic [ref=e1544]:
+        - generic [ref=e1545]:
+          - generic [ref=e1546]:
+            - heading "OUR BRANDS" [level=2] [ref=e1547]
+            - list [ref=e1548]:
+              - listitem [ref=e1549]:
+                - link "EPAM CONTINUUM" [ref=e1550] [cursor=pointer]:
+                  - /url: https://www.epam.com/services/epam-continuum
+              - listitem [ref=e1551]:
+                - link "EMPATHY LAB (opens in a new tab)" [ref=e1552] [cursor=pointer]:
+                  - /url: https://empathylab.com/
+                  - text: EMPATHY LAB
+                  - generic [ref=e1553]: (opens in a new tab)
+              - listitem [ref=e1554]:
+                - link "TEST IO (opens in a new tab)" [ref=e1555] [cursor=pointer]:
+                  - /url: https://test.io/
+                  - text: TEST IO
+                  - generic [ref=e1556]: (opens in a new tab)
+              - listitem [ref=e1557]:
+                - link "Reliable AI Lab (opens in a new tab)" [ref=e1558] [cursor=pointer]:
+                  - /url: https://epam-rail.com/
+                  - text: Reliable AI Lab
+                  - generic [ref=e1559]: (opens in a new tab)
+            - heading "SOLUTIONSHUB" [level=2] [ref=e1560]
+            - generic [ref=e1561]:
+              - paragraph [ref=e1562]:
+                - generic [ref=e1564]:
+                  - text: Explore our enterprise software products, open source solutions and accelerators on
+                  - link "EPAM SolutionsHub" [ref=e1565] [cursor=pointer]:
+                    - /url: https://solutionshub.epam.com/
+                  - text: .
+              - paragraph [ref=e1566]
+              - paragraph [ref=e1567]
+              - paragraph [ref=e1568]
+              - heading "PARTNERS" [level=2] [ref=e1569]:
+                - generic [ref=e1571]: PARTNERS
+              - paragraph [ref=e1572]
+              - paragraph [ref=e1573]:
+                - text: Learn more about our
+                - link "Alliances and Partnerships" [ref=e1574] [cursor=pointer]:
+                  - /url: /services/partners
+                - text: .
+          - generic [ref=e1575]:
+            - heading "policies" [level=2] [ref=e1576]
+            - generic [ref=e1577]:
+              - list [ref=e1578]:
+                - listitem [ref=e1579]:
+                  - link "INVESTORS" [ref=e1580] [cursor=pointer]:
+                    - /url: https://www.epam.com/investors
+                - listitem [ref=e1581]:
+                  - link "OPEN SOURCE" [ref=e1582] [cursor=pointer]:
+                    - /url: https://www.epam.com/services/engineering/open-source
+                - listitem [ref=e1583]:
+                  - link "PRIVACY POLICY" [ref=e1584] [cursor=pointer]:
+                    - /url: https://www.epam.com/privacy-policy
+                - listitem [ref=e1585]:
+                  - link "PRC Privacy Policy" [ref=e1586] [cursor=pointer]:
+                    - /url: https://www.epam.com/prc-privacy-policy
+                - listitem [ref=e1587]:
+                  - link "COOKIE POLICY" [ref=e1588] [cursor=pointer]:
+                    - /url: https://www.epam.com/cookie-policy
+              - list [ref=e1589]:
+                - listitem [ref=e1590]:
+                  - link "APPLICANT PRIVACY NOTICE" [ref=e1591] [cursor=pointer]:
+                    - /url: https://www.epam.com/applicant-privacy-notice
+                - listitem [ref=e1592]:
+                  - link "WEB ACCESSIBILITY" [ref=e1593] [cursor=pointer]:
+                    - /url: https://www.epam.com/web-accessibility-statement
+                - listitem [ref=e1594]:
+                  - link "UK MODERN SLAVERY STATEMENT (PDF)" [ref=e1595] [cursor=pointer]:
+                    - /url: https://www.epam.com/content/dam/epam/ethics-and-compliance/Modern_Slavery_Statement_2024.pdf
+                - listitem [ref=e1596]:
+                  - link "Recruitment Fraud Disclaimer" [ref=e1597] [cursor=pointer]:
+                    - /url: https://www.epam.com/careers/recruitment-fraud-disclaimer
+                - listitem [ref=e1598]:
+                  - link "Code of Ethical Conduct (PDF)" [ref=e1599] [cursor=pointer]:
+                    - /url: https://www.epam.com/content/dam/epam/company/about/ethics---compliance/code-of-conduct/Code-Of-Conduct_01_26.pdf
+          - generic [ref=e1600]:
+            - heading "SOCIAL" [level=2] [ref=e1601]
+            - list [ref=e1602]:
+              - listitem [ref=e1603]:
+                - link "LinkedIn (opens in a new tab)" [ref=e1604] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/epam-systems/
+                  - generic [ref=e1606]: LinkedIn (opens in a new tab)
+              - listitem [ref=e1607]:
+                - link "Facebook (opens in a new tab)" [ref=e1608] [cursor=pointer]:
+                  - /url: https://www.facebook.com/EPAM.Global
+                  - generic [ref=e1610]: Facebook (opens in a new tab)
+              - listitem [ref=e1611]:
+                - link "Instagram (opens in a new tab)" [ref=e1612] [cursor=pointer]:
+                  - /url: https://www.instagram.com/epamsystems/
+                  - generic [ref=e1614]: Instagram (opens in a new tab)
+              - listitem [ref=e1615]:
+                - link "Youtube (opens in a new tab)" [ref=e1616] [cursor=pointer]:
+                  - /url: https://www.youtube.com/c/EPAMSystemsGlobal
+                  - generic [ref=e1618]: Youtube (opens in a new tab)
+            - generic [ref=e1619]:
+              - heading "SUBSCRIBE" [level=2] [ref=e1620]
+              - paragraph [ref=e1622]:
+                - text: Manage and customize your
+                - link "email subscription" [ref=e1623] [cursor=pointer]:
+                  - /url: https://preferences.epam.com/Preference-Center.html
+                - text: preferences
+        - paragraph [ref=e1625]:
+          - text: © 2026 EPAM Systems, Inc.
+          - text: All Rights Reserved. EPAM and the EPAM logo are registered trademarks of EPAM Systems, Inc.
+  - region "Cookie banner" [ref=e1626]:
+    - dialog "Privacy" [ref=e1627]:
+      - generic [ref=e1629]:
+        - generic [ref=e1632]:
+          - text: This website uses cookies for analytics, personalization and advertising. By continuing to browse, you agree to our use of cookies. To learn more, click
+          - link "Cookie Policy., opens in a new tab" [active] [ref=e1633] [cursor=pointer]:
+            - /url: https://www.epam.com/cookie-policy
+            - text: Cookie Policy
+        - generic [ref=e1635]:
+          - button "Cookies Settings" [ref=e1636] [cursor=pointer]
+          - button "Accept All" [ref=e1637] [cursor=pointer]
+```

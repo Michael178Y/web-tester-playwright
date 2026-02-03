@@ -1,0 +1,24 @@
+{
+  "name": "web-tester-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Michael178Y/web-tester-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Michael178Y/web-tester-playwright/issues"
+  },
+  "homepage": "https://github.com/Michael178Y/web-tester-playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1"
+  }
+}
